@@ -1,3 +1,6 @@
+## 0.8.2
+* Bump `firebase_core_platform_interface` to ^7.0.0 for Firebase Core 4.9+ compatibility
+
 ## 0.8.1
 * Bump dependencies (Thanks @Lzyct)
 ## 0.8.0
